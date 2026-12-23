@@ -6,7 +6,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 CACHE = ROOT / "data_cache"        # 下載過的資料（斷線時會改用這裡的）
 RESULTS = ROOT / "results"         # 表格、圖、測試集預測
-ARTIFACT = ROOT / "artifacts" / "model.pt"     # 訓練好的模型
+ARTIFACT = ROOT / "model.pt"     # 訓練好的模型
 LOG = ROOT / "predictions_log.csv"             # 每天早上的正式預測紀錄
 BEST_PARAMS = ROOT / "best_params.json"        # tune.py 找到的參數（有檔案就自動套用）
 
